@@ -1,0 +1,10 @@
+Microsoft Certified: Azure Developer Associate (AZ-204)
+Microsoft Certified: .NET Developer (via MCSD retirement replacements)
+Microsoft Certified: DevOps Engineer Expert (AZ-400)
+Microsoft Certified: Power Platform Developer Associate
+Recommended Learning Paths for 3+ Years Experienced .NET Dev
+To stay competitive, I’d suggest:
+AZ-204 (Azure Developer Associate) – Cloud + .NET integration.
+Angular or React Certification – To prove strong frontend skills alongside .NET.
+CKAD – If aiming for microservices/Kubernetes-based roles.
+PSD – Agile methodology alignment.

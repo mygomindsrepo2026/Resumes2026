@@ -1,0 +1,33 @@
+Dear [Hiring Manager’s Name],
+
+I am writing to express my interest in the position of .NET Developer at [Company Name]. With over 3 years of experience in developing, deploying, and maintaining enterprise web applications, I bring a strong blend of technical expertise, problem-solving abilities, and a commitment to delivering high-quality software solutions.
+
+In my current role at 3S-Infotech, I have been involved in the end-to-end software development lifecycle, from requirements gathering and architecture design to deployment and maintenance. My technical expertise includes:
+
+Backend Development: .NET Core (3.1, 5, 6+), ASP.NET MVC, RESTful Web APIs, Microservices, EF Core, LINQ, Dependency Injection
+
+Frontend Development: Angular, TypeScript, Bootstrap, HTML5, CSS3, JavaScript, jQuery, AJAX
+
+Database & ORM: Microsoft SQL Server, EF Core (Code First & Database First), Stored Procedures, Triggers, Query Optimization
+
+Tools & Testing: Postman, Swagger, NuGet, Git, Visual Studio 2022, Azure Web Apps
+
+Architecture & Patterns: N-Tier, MVC, Repository Pattern, SOLID Principles
+
+Some highlights of my career include:
+
+Successfully developed and deployed scalable microservices-based applications using .NET Core and Angular.
+
+Received a "Spot Light" Award for my contributions to the successful delivery of the RTA project.
+
+Enhanced application performance by optimizing SQL queries and implementing caching strategies.
+
+I am confident that my combination of technical skills, client-facing experience, and dedication to continuous learning will make me a valuable asset to your team. I am eager to contribute to [Company Name]’s success and would welcome the opportunity to discuss how my background aligns with your needs.
+
+Thank you for considering my application. I have attached my resume for your review and look forward to the opportunity to interview.
+
+Sincerely,
+[Your Full Name]
+Email: [Your Email Address]
+Phone: [Your Phone Number]
+LinkedIn: [Your LinkedIn URL]
